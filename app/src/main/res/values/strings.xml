@@ -1,0 +1,205 @@
+<resources>
+    <!-- App -->
+    <string name="app_name">Language Master</string>
+    <string name="version">Версия %s</string>
+
+    <!-- Common -->
+    <string name="loading">Загрузка...</string>
+    <string name="error">Ошибка</string>
+    <string name="retry">Повторить</string>
+    <string name="cancel">Отмена</string>
+    <string name="save">Сохранить</string>
+    <string name="delete">Удалить</string>
+    <string name="edit">Редактировать</string>
+    <string name="share">Поделиться</string>
+    <string name="continue_text">Продолжить</string>
+    <string name="skip">Пропустить</string>
+    <string name="back">Назад</string>
+    <string name="next">Далее</string>
+    <string name="finish">Завершить</string>
+    <string name="search">Поиск</string>
+
+    <!-- Welcome Screen -->
+    <string name="welcome_title">Изучайте языки с удовольствием!</string>
+    <string name="welcome_subtitle">Восстанавливайте тексты, улучшайте словарный запас</string>
+    <string name="start_learning">Начать обучение</string>
+    <string name="play_as_guest">Играть как гость</string>
+
+    <!-- Login Screen -->
+    <string name="login_title">Вход</string>
+    <string name="register_title">Регистрация</string>
+    <string name="email">Email</string>
+    <string name="password">Пароль</string>
+    <string name="confirm_password">Подтвердите пароль</string>
+    <string name="username">Имя пользователя</string>
+    <string name="login">Войти</string>
+    <string name="register">Зарегистрироваться</string>
+    <string name="forgot_password">Забыли пароль?</string>
+    <string name="no_account">Нет аккаунта? Зарегистрируйтесь</string>
+    <string name="have_account">Уже есть аккаунт? Войдите</string>
+    <string name="login_success">Вход выполнен успешно</string>
+    <string name="registration_success">Регистрация прошла успешно</string>
+
+    <!-- Language Selection -->
+    <string name="select_language">Выберите язык</string>
+    <string name="language_english">Английский</string>
+    <string name="language_spanish">Испанский</string>
+    <string name="language_french">Французский</string>
+    <string name="language_german">Немецкий</string>
+    <string name="language_russian">Русский</string>
+    <string name="language_chinese">Китайский</string>
+    <string name="language_japanese">Японский</string>
+    <string name="language_korean">Корейский</string>
+    <string name="language_italian">Итальянский</string>
+    <string name="language_portuguese">Португальский</string>
+
+    <!-- Difficulty -->
+    <string name="select_difficulty">Выберите сложность</string>
+    <string name="difficulty_easy">Легкий</string>
+    <string name="difficulty_medium">Средний</string>
+    <string name="difficulty_hard">Сложный</string>
+    <string name="easy_description">Скрыты отдельные буквы\nДоступны подсказки\nБольше времени на ответ</string>
+    <string name="medium_description">Скрыты целые слова\nОграниченное время\nМеньше подсказок</string>
+    <string name="hard_description">Удалены целые фразы\nСтрогое ограничение времени\nПодсказки недоступны</string>
+
+    <!-- Game Screen -->
+    <string name="game_title">Игра</string>
+    <string name="exercise">Упражнение</string>
+    <string name="of">из</string>
+    <string name="time_left">Осталось времени</string>
+    <string name="hints">Подсказки</string>
+    <string name="score">Очки</string>
+    <string name="enter_answer">Введите ответ</string>
+    <string name="submit_answer">Отправить ответ</string>
+    <string name="correct">Правильно!</string>
+    <string name="incorrect">Неправильно!</string>
+    <string name="time_up">Время вышло!</string>
+    <string name="use_hint">Использовать подсказку</string>
+    <string name="hint_used">Подсказка использована</string>
+    <string name="no_hints_left">Подсказки закончились</string>
+    <string name="select_word">Выберите правильное слово</string>
+
+    <!-- Result Screen -->
+    <string name="results">Результаты</string>
+    <string name="game_completed">Игра завершена!</string>
+    <string name="total_score">Всего очков</string>
+    <string name="correct_answers">Правильные ответы</string>
+    <string name="incorrect_answers">Неправильные ответы</string>
+    <string name="time_spent">Затраченное время</string>
+    <string name="accuracy">Точность</string>
+    <string name="stars">Звезды</string>
+    <string name="play_again">Играть снова</string>
+    <string name="back_to_menu">Вернуться в меню</string>
+    <string name="share_results">Поделиться результатами</string>
+
+    <!-- Statistics -->
+    <string name="statistics">Статистика</string>
+    <string name="overall_stats">Общая статистика</string>
+    <string name="detailed_stats">Детальная статистика</string>
+    <string name="language_stats">Статистика по языкам</string>
+    <string name="total_exercises">Всего упражнений</string>
+    <string name="completed_exercises">Завершено упражнений</string>
+    <string name="best_score">Лучший результат</string>
+    <string name="average_time">Среднее время</string>
+    <string name="languages_learned">Изучено языков</string>
+    <string name="completion_rate">Процент завершения</string>
+
+    <!-- Profile -->
+    <string name="profile">Профиль</string>
+    <string name="my_profile">Мой профиль</string>
+    <string name="edit_profile">Редактировать профиль</string>
+    <string name="level">Уровень</string>
+    <string name="experience">Опыт</string>
+    <string name="coins">Монеты</string>
+    <string name="daily_streak">Ежедневная серия</string>
+    <string name="logout">Выйти</string>
+    <string name="login_to_save">Войдите, чтобы сохранять прогресс</string>
+    <string name="guest_mode">Гостевой режим</string>
+
+    <!-- Settings -->
+    <string name="settings">Настройки</string>
+    <string name="game_settings">Настройки игры</string>
+    <string name="sound">Звук</string>
+    <string name="vibration">Вибрация</string>
+    <string name="notifications">Уведомления</string>
+    <string name="language_settings">Язык интерфейса</string>
+    <string name="difficulty_settings">Настройки сложности</string>
+    <string name="hint_settings">Настройки подсказок</string>
+    <string name="timer_settings">Настройки таймера</string>
+    <string name="auto_save">Автосохранение</string>
+    <string name="reset_progress">Сбросить прогресс</string>
+    <string name="export_data">Экспортировать данные</string>
+    <string name="restore_purchases">Восстановить покупки</string>
+    <string name="about_app">О приложении</string>
+    <string name="help_support">Помощь и поддержка</string>
+    <string name="privacy_policy">Политика конфиденциальности</string>
+    <string name="terms_of_service">Условия использования</string>
+
+    <!-- Categories -->
+    <string name="category_general">Общие фразы</string>
+    <string name="category_travel">Путешествия</string>
+    <string name="category_food">Еда и рестораны</string>
+    <string name="category_business">Бизнес</string>
+    <string name="category_science">Наука и технологии</string>
+    <string name="category_art">Искусство и культура</string>
+    <string name="category_sports">Спорт</string>
+    <string name="category_health">Здоровье</string>
+    <string name="category_education">Образование</string>
+    <string name="category_entertainment">Развлечения</string>
+
+    <!-- Errors -->
+    <string name="error_network">Ошибка сети. Проверьте подключение</string>
+    <string name="error_server">Ошибка сервера. Попробуйте позже</string>
+    <string name="error_unknown">Неизвестная ошибка</string>
+    <string name="error_invalid_email">Некорректный email</string>
+    <string name="error_invalid_password">Пароль должен содержать минимум 6 символов</string>
+    <string name="error_passwords_not_match">Пароли не совпадают</string>
+    <string name="error_user_exists">Пользователь с таким email уже существует</string>
+    <string name="error_invalid_credentials">Неверный email или пароль</string>
+    <string name="error_empty_field">Поле не может быть пустым</string>
+
+    <!-- Success -->
+    <string name="success_saved">Сохранено успешно</string>
+    <string name="success_updated">Обновлено успешно</string>
+    <string name="success_deleted">Удалено успешно</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_confirm">Подтвердить</string>
+    <string name="dialog_cancel">Отмена</string>
+    <string name="dialog_yes">Да</string>
+    <string name="dialog_no">Нет</string>
+    <string name="dialog_ok">OK</string>
+    <string name="dialog_reset_progress">Сбросить прогресс?</string>
+    <string name="dialog_reset_progress_message">Все ваши достижения будут удалены. Это действие нельзя отменить.</string>
+    <string name="dialog_logout">Выйти из аккаунта?</string>
+    <string name="dialog_logout_message">Вы уверены, что хотите выйти?</string>
+    <string name="dialog_delete_account">Удалить аккаунт?</string>
+    <string name="dialog_delete_account_message">Все ваши данные будут удалены без возможности восстановления.</string>
+
+    <!-- Tutorial -->
+    <string name="tutorial_welcome">Добро пожаловать в Language Master!</string>
+    <string name="tutorial_step1">Восстанавливайте пропущенные слова в текстах</string>
+    <string name="tutorial_step2">Используйте подсказки, если не знаете ответ</string>
+    <string name="tutorial_step3">Следите за временем для получения бонусов</string>
+    <string name="tutorial_step4">Повышайте уровень и открывайте новые языки</string>
+    <string name="tutorial_got_it">Понятно!</string>
+    <string name="tutorial_skip">Пропустить обучение</string>
+
+    <!-- Achievements -->
+    <string name="achievement_first_win">Первая победа</string>
+    <string name="achievement_perfect_game">Идеальная игра</string>
+    <string name="achievement_streak_7">7-дневная серия</string>
+    <string name="achievement_streak_30">30-дневная серия</string>
+    <string name="achievement_language_master">Мастер языка</string>
+    <string name="achievement_polyglot">Полиглот</string>
+    <string name="achievement_speed_runner">Спидраннер</string>
+
+    <!-- Shop -->
+    <string name="shop">Магазин</string>
+    <string name="buy_hints">Купить подсказки</string>
+    <string name="premium">Премиум</string>
+    <string name="remove_ads">Убрать рекламу</string>
+    <string name="unlock_all_languages">Разблокировать все языки</string>
+    <string name="custom_themes">Пользовательские темы</string>
+    <string name="restore_purchase">Восстановить покупку</string>
+</resources>
